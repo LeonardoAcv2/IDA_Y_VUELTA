@@ -2,12 +2,12 @@
   "type": "PLANAR",
   "properties": {
     "top": 0,
-    "left": 137,
-    "width": 1725,
-    "height": 2300,
+    "left": 37,
+    "width": 1176,
+    "height": 1568,
     "isRotated": false,
-    "originalWidth": 2000,
-    "originalHeight": 2300
+    "originalWidth": 1250,
+    "originalHeight": 1568
   },
   "imagePath": "image-targets/Estudio_luminance.png",
   "metadata": null,
@@ -18,6 +18,6 @@
     "thumbnailImage": "Estudio_thumbnail.png",
     "luminanceImage": "Estudio_luminance.png"
   },
-  "created": 1796324896373,
-  "updated": 1796324896373
+  "created": 1796335165218,
+  "updated": 1796335165218
 }
